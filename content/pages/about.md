@@ -112,6 +112,101 @@ A: Clients pay one agreed-upon monthly fee instead of hourly billing. That fee c
 **Q: Does Accord Advisors serve churches and nonprofits?**
 A: Yes. Accord Advisors provides accounting and staffing compliance support for churches and religious organizations nationwide, an area many general accounting firms rarely handle with the same depth.
 
+<!-- block: team-grid | variant: gallery -->
+## Meet our team
+
+### Ryan Deckard
+photo: Ryan.jpg
+Managing Partner
+
+### Kelly Root
+photo: Kelly.jpg
+Firm Administrator
+
+### Jill Bailey
+photo: Jill.jpg
+Client Manager
+
+### Michelle Parker
+photo: Michelle.jpg
+Client Accounting Specialist
+
+### Cynthia Pennington
+photo: cynthia-pennington.jpg
+Administrative Assistant
+
+### Sean Hanthorn
+photo: sean-hanthorn.jpg
+Director of Operations
+
+### Amy Young
+photo: Amy.jpg
+Client Manager
+
+### Anita Altop
+photo: Anita.jpg
+Client Manager
+
+### Heather Vehslage
+photo: heather-vehslage.jpg
+Client Accounting Specialist
+
+### Risha Mitchell
+photo: Risha.jpg
+Client Experience Ambassador
+
+### Julie Jones
+photo: julie-jones.jpg
+Front Office Coordinator
+
+### Theresa Moler
+photo: theresa-moler-1.jpg
+Client Accounting Specialist
+
+### Coy McKnight
+photo: Coy.jpg
+Client Accounting Specialist
+
+### Grace Altop
+photo: grace-altop.jpg
+Client Accounting Specialist
+
+### Lisa Dillon
+photo: Lisa.jpg
+Bookkeeping / Payroll Specialist
+
+### Junia Ray
+photo: Junia-Ray.jpg
+Client Accounting Specialist
+
+### Riley Welcome
+photo: Riley-Welcome.jpg
+Client Accounting Specialist
+
+### Jared Hammack, CPA
+photo: jared-hammack-avatar.svg
+Managing Partner
+
+### Molly Hammack
+photo: molly-hammack-avatar.svg
+Office Coordinator
+
+### Rachel Logston
+photo: rachel-logston-avatar.svg
+Payroll Specialist
+
+### Wendi Elmore
+photo: wendi-elmore-avatar.svg
+Manager
+
+### Hanna Maynard
+photo: hanna-maynard-avatar.svg
+Bill Pay Specialist
+
+### Lindsey McCollum
+photo: lindsey-mccollum-avatar.svg
+Bookkeeper
+
 <!-- block: cta-banner | variant: image-bg | image: handshake-consultation-office.jpg | alt: "Advisor shaking hands with a client after a consultation meeting" | query: "advisor handshake client meeting" -->
 ## Let's talk about your practice or business
 
